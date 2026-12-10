@@ -13,7 +13,7 @@ spec:
       labels:
         app: kactus-web
     spec:
-    containers:
+      containers:
         - name: wordpress
           image: kaynixs77/kactus-web:nm-1
           envFrom:
@@ -31,7 +31,7 @@ spec:
           volumeMounts:
             - name: uploads
               mountPath: /var/www/html/wp-content/uploads
-    volumes:
+      volumes:
         - name: uploads
           persistentVolumeClaim:
             claimName: kactus-uploads
